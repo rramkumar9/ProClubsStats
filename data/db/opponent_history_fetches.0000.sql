@@ -107,3 +107,6 @@ INSERT INTO "opponent_history_fetches"(rowid, "club_id", "fetched_at", "calls_ma
 INSERT INTO "opponent_history_fetches"(rowid, "club_id", "fetched_at", "calls_made", "calls_failed", "matches_seen", "matches_new") VALUES(107,'2148411',1797656522,3,0,10,9);
 INSERT INTO "opponent_history_fetches"(rowid, "club_id", "fetched_at", "calls_made", "calls_failed", "matches_seen", "matches_new") VALUES(108,'2460133',1797656555,3,0,10,9);
 INSERT INTO "opponent_history_fetches"(rowid, "club_id", "fetched_at", "calls_made", "calls_failed", "matches_seen", "matches_new") VALUES(109,'766374',1797656589,3,0,10,9);
+INSERT INTO "opponent_history_fetches"(rowid, "club_id", "fetched_at", "calls_made", "calls_failed", "matches_seen", "matches_new") VALUES(110,'1241260',1797660200,3,0,12,11);
+INSERT INTO "opponent_history_fetches"(rowid, "club_id", "fetched_at", "calls_made", "calls_failed", "matches_seen", "matches_new") VALUES(111,'1643747',1797660246,3,0,10,9);
+INSERT INTO "opponent_history_fetches"(rowid, "club_id", "fetched_at", "calls_made", "calls_failed", "matches_seen", "matches_new") VALUES(112,'2335826',1797660281,3,0,10,9);

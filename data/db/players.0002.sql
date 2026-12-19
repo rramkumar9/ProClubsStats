@@ -212,8 +212,8 @@ INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_see
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2211,'1009972375078','Chirihuillo_87',1796876961,1796876961);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2212,'1204062637','Wesman54321',1796876964,1796876964);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2213,'1008460883744','Exodus Sins',1796876964,1796876964);
-INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2214,'760708745','Calicane818',1796876967,1796876967);
-INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2215,'1719081179','OOHHHH__WHAT',1796876967,1796876967);
+INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2214,'760708745','Calicane818',1796876967,1797660286);
+INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2215,'1719081179','OOHHHH__WHAT',1796876967,1797660286);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2216,'1004792935121','faze_carluri01',1796876970,1796882086);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2217,'1006583564196','pato_antonio21',1796876970,1796882086);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2218,'1006594724425','Crack4567_-',1796876970,1796876970);
@@ -288,7 +288,7 @@ INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_see
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2287,'1009788796501','Bvd_admm',1796882031,1796882031);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2288,'1005837270013','august_kai0817',1796882034,1797484372);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2289,'1008467996890','Cargospeed69',1796882034,1797484372);
-INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2290,'1208642173','sickofhimm',1796882037,1797393406);
+INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2290,'1208642173','sickofhimm',1796882037,1797660295);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2291,'1992513208','luvpradaa-',1796882041,1796882041);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2292,'1003461659703','mxffintop-',1796882041,1796882041);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2293,'1006009430704','temp-669987945',1796882041,1796882041);
@@ -561,8 +561,8 @@ INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_see
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2560,'1831533243','bocchltr',1796946993,1796946993);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2561,'1004676670389','kikianbu',1796946993,1796946993);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2562,'1006360976728','DABIN-SITHLORD',1796946993,1796946993);
-INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2563,'174907722','lo_6710k',1796946996,1796946996);
-INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2564,'1006119842433','akillzlowks',1796946996,1796946996);
+INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2563,'174907722','lo_6710k',1796946996,1797660292);
+INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2564,'1006119842433','akillzlowks',1796946996,1797660292);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2565,'1830164717','Redskinssuperfan',1796947000,1796947000);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2566,'1003823932871','GG_Stolaw',1796947000,1796947000);
 INSERT INTO "players"(rowid, "player_id", "latest_name", "first_seen", "last_seen") VALUES(2567,'1003669870387','S0AP222',1796947003,1796947003);
