@@ -1,0 +1,13 @@
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(1,'1','Shot Stopper',1,'goalkeeper build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(2,'2','Sweeper Keeper',1,'goalkeeper build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(3,'3','Progressor',1,'defender build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(4,'4','Boss',1,'defender build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(5,'5','Disruptor',1,'confirmed in game; FC27 replaced Engine with Disruptor');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(6,'6','Marauder',1,'confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(7,'7','Recycler',1,'midfielder build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(8,'8','Maestro',1,'midfielder build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(9,'9','Creator',1,'midfielder build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(10,'10','Spark',1,'attacker build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(11,'11','Magician',1,'attacker build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(12,'12','Finisher',1,'attacker build, confirmed in game');
+INSERT INTO "archetype_map"(rowid, "archetype_id", "name", "verified", "note") VALUES(13,'13','Target',1,'attacker build, confirmed in game');

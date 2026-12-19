@@ -13,6 +13,9 @@ Usage (from this folder):
     .venv\\Scripts\\python main.py --open       # build, then open in a browser
     .venv\\Scripts\\python main.py --no-ask     # never stop for season-ladder questions
 
+The match database is kept in git as text under data/db (see tools/dbsync.py). A fresh clone
+rebuilds the database from it on the first run, and --poll exports it again afterwards.
+
 The season ladder (fc27/ladder.py) asks, once each, for division rules it has not seen yet
 (points target, chances, promotion series) and saves the answers in ladder.json.
 """
@@ -26,6 +29,7 @@ import webbrowser
 from pathlib import Path
 
 from fc27 import data, ladder, site
+from tools import dbsync
 
 OUT = Path(__file__).resolve().parent / "reports"
 
@@ -37,9 +41,13 @@ def main() -> int:
     ap.add_argument("--out", type=Path, default=OUT, help="output folder")
     ap.add_argument("--no-ask", action="store_true", help="skip season-ladder questions")
     args = ap.parse_args()
+    if not data.DB.exists() and (dbsync.OUT / "schema.sql").exists():
+        print("No local database yet: rebuilding it from data/db (the copy in git)...")
+        dbsync.import_()
     if args.poll:
         print("Polling EA via ClubsXI (also backfills opponent histories; a few minutes)...")
         subprocess.run([sys.executable, str(data.CLUBSXI / "run.py"), "poll"], cwd=data.CLUBSXI, check=True)
+        dbsync.export()
     if data.DB.exists():
         res = ladder.resolve(sqlite3.connect(data.DB), ask=not args.no_ask and sys.stdin.isatty())
         print(ladder.summary(res))

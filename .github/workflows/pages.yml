@@ -1,0 +1,50 @@
+# Builds the site from the database copy in data/db and publishes it to GitHub Pages.
+# Runs when new data or code is pushed. Nothing here talks to EA: polling happens on the PC.
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      # Pro-player photos come from Wikipedia; keep them between runs instead of refetching.
+      - uses: actions/cache@v4
+        with:
+          path: reports/img
+          key: photos-${{ github.run_id }}
+          restore-keys: photos-
+      - run: python main.py --no-ask
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: reports
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

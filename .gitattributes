@@ -1,0 +1,2 @@
+# Database copy: keep LF so exports from Windows and Linux are byte-identical, and hide it from diffs stats.
+data/db/*.sql text eol=lf linguist-generated=true

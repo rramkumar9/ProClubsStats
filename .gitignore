@@ -15,3 +15,4 @@ reports/
 # Logs from scheduled runs
 logs/
 *.log
+*.importing
