@@ -1,0 +1,17 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Generated site (rebuild with: python main.py)
+reports/
+
+# Collected data lives in FC-27-ClubsXI/data (ignored by that repo)
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Logs from scheduled runs
+logs/
+*.log

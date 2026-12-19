@@ -1,0 +1,80 @@
+{
+  "_help": "Answers for the season ladder (fc27/ladder.py). Edit or delete an entry to be asked again.",
+  "points_after_move": 0,
+  "start_division": null,
+  "start_division_note": "",
+  "trust_counters": true,
+  "division_at": {},
+  "ea_hint": null,
+  "divisions": {
+    "5": {
+      "series": [
+        1,
+        3
+      ]
+    },
+    "4": {
+      "series": [
+        2,
+        3
+      ]
+    },
+    "3": {
+      "series": [
+        3,
+        4
+      ],
+      "chances": 3,
+      "qualify": 12,
+      "_note": "told 2026-12-10: 12 pts target, 3 chances, promotion series 3 of 4, promotes to Division 2"
+    },
+    "2": {
+      "series_options": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "qualify": 16,
+      "chances": 3
+    },
+    "1": {
+      "series_options": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    }
+  },
+  "anchors": {
+    "243632777870338": {
+      "division": 3,
+      "phase": "reg",
+      "points": 9,
+      "chances": 3,
+      "_note": "told 2026-12-10"
+    }
+  },
+  "start_from": {
+    "before_match": "243650693890417",
+    "note": "Told 2026-12-10: the last 4 games (Las Vegas Lads W, Slow n Weak FC W, Gordibuenoss L, edp central L) were the Division 3 promotion series; it failed and the club is back in Division 3 with 9 points and 3 chances. Counting starts here.",
+    "state": {
+      "division": 3,
+      "phase": "promo",
+      "series_won": 0,
+      "series_lost": 0,
+      "points_before": 9
+    },
+    "_base_promotions": 2,
+    "_base_relegations": 0
+  }
+}
