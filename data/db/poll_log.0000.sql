@@ -39,3 +39,5 @@ INSERT INTO "poll_log"(rowid, "id", "started_at", "finished_at", "calls_made", "
 INSERT INTO "poll_log"(rowid, "id", "started_at", "finished_at", "calls_made", "calls_failed", "matches_seen", "matches_new", "matches_duplicate", "errors") VALUES(23,23,1797484342,1797488040,44,0,40,30,10,NULL);
 INSERT INTO "poll_log"(rowid, "id", "started_at", "finished_at", "calls_made", "calls_failed", "matches_seen", "matches_new", "matches_duplicate", "errors") VALUES(24,24,1797566750,1797567018,89,0,76,65,11,NULL);
 INSERT INTO "poll_log"(rowid, "id", "started_at", "finished_at", "calls_made", "calls_failed", "matches_seen", "matches_new", "matches_duplicate", "errors") VALUES(25,25,1797570087,1797570228,46,0,42,32,10,NULL);
+INSERT INTO "poll_log"(rowid, "id", "started_at", "finished_at", "calls_made", "calls_failed", "matches_seen", "matches_new", "matches_duplicate", "errors") VALUES(26,26,1797643091,1797643106,5,0,10,0,10,NULL);
+INSERT INTO "poll_log"(rowid, "id", "started_at", "finished_at", "calls_made", "calls_failed", "matches_seen", "matches_new", "matches_duplicate", "errors") VALUES(27,27,1797656440,1797656626,62,0,58,47,11,NULL);
